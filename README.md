@@ -88,31 +88,31 @@ This is a **grid-based** equilibrium search. Increasing the number of candidate 
 <p align="center">
   <img src="https://github.com/JaydipSen/Retail_Price_Competition_A_Game_Theory_Application/raw/main/images/2_figure.jpg"
        alt="Retail Price Competition: A Game-Theory Application"
-       width="200">
+       width="600">
 </p>
 
 <p align="center">
   <img src="https://github.com/JaydipSen/Retail_Price_Competition_A_Game_Theory_Application/raw/main/images/3_figure.jpg"
        alt="Retail Price Competition: A Game-Theory Application"
-       width="200">
+       width="600">
 </p>
 
 <p align="center">
   <img src="https://github.com/JaydipSen/Retail_Price_Competition_A_Game_Theory_Application/raw/main/images/3_figure.jpg"
        alt="Retail Price Competition: A Game-Theory Application"
-       width="200">
+       width="600">
 </p>
 
 <p align="center">
   <img src="https://github.com/JaydipSen/Retail_Price_Competition_A_Game_Theory_Application/raw/main/images/4_figure.jpg"
        alt="Retail Price Competition: A Game-Theory Application"
-       width="200">
+       width="600">
 </p>
 
 <p align="center">
   <img src="https://github.com/JaydipSen/Retail_Price_Competition_A_Game_Theory_Application/raw/main/images/5_figure.jpg"
        alt="Retail Price Competition: A Game-Theory Application"
-       width="200">
+       width="600">
 </p>
 
 
